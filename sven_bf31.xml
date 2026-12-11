@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/maksym/projects/sven_bf31/sven_bf31.kicad_sch</source>
+    <date>сб, 18-чер-2022 00:10:39 +0300</date>
+    <tool>Eeschema 6.0.4</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>sven_bf31.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L7.0mm_W3.5mm_H13.0mm_P5.00mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bff416d4-725e-4fc8-b0d7-85cb9b622112</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L11.0mm_W5.5mm_H14.0mm_P7.50mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e5e737d-01db-4da2-89db-99482851d03a</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L11.0mm_W5.5mm_H14.0mm_P7.50mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb211a3f-7c25-49db-a63a-e7354fc83dbe</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L7.0mm_W3.5mm_H13.0mm_P5.00mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41c6bee7-23d2-4341-9470-1ff2022a184d</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L5.5mm_W2.8mm_H12.0mm_P3.50mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1afdbf56-dc92-4419-b304-8096eeec5c73</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L7.0mm_W3.5mm_H13.0mm_P5.00mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2adf3e42-4626-4f4f-97d1-e5fcbb7ec6e6</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L7.0mm_W3.5mm_H13.0mm_P5.00mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4634a10f-3664-4581-b908-fde23fb26365</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>C</value>
+      <footprint>footprints:C_Rect_L5.5mm_W2.8mm_H12.0mm_P3.50mm_2A</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ebd41e5-adbf-4527-bc03-4f98ac1d31e0</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e868ca6-7e7f-4350-904e-e195c2d69809</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f0af283-1e8d-4eed-9eb5-8203b1d45c7d</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a389c75c-b74c-4283-8416-4cf002b8a380</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30f09286-95d4-4c05-bd76-673c05b0e06d</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D18.0mm_P7.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f56e56d-9cd3-440b-b972-1ba6b38673cc</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>C_Polarized</value>
+      <footprint>Capacitor_THT:CP_Radial_D18.0mm_P7.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>072798ed-a984-47ba-b4e1-5646e5b80b92</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>C</value>
+      <footprint>Capacitor_THT:C_Disc_D9.0mm_W5.0mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>512e0b6b-1a81-416a-ae38-fb629a24cfe8</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>C</value>
+      <footprint>Capacitor_THT:C_Disc_D9.0mm_W5.0mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>222a4283-ba0a-43a3-ba08-9dce6d52effc</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>C</value>
+      <footprint>Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3d9bd36-3898-42c9-9ffd-a79d13e1a167</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>D</value>
+      <footprint>Diode_THT:D_P600_R-6_P20.00mm_Horizontal</footprint>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2884b291-e42a-4f0a-9198-7ab8b40fe41a</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>D</value>
+      <footprint>Diode_THT:D_P600_R-6_P20.00mm_Horizontal</footprint>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43bd5e81-2f0f-41e8-a369-a6e72bfa9c1e</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>D</value>
+      <footprint>Diode_THT:D_P600_R-6_P20.00mm_Horizontal</footprint>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26a040b6-6869-4e76-8beb-95773650e944</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>D</value>
+      <footprint>Diode_THT:D_P600_R-6_P20.00mm_Horizontal</footprint>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07670552-eb5f-4ac5-bc55-a174e566b3f3</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>518bcb79-f309-4e96-8cce-b72f7737d03d</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_01x03</value>
+      <footprint>Connector_JST:JST_VH_B3P-VH-B_1x03_P3.96mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6475547d-3216-45a4-a15c-48314f1dd0f9</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Conn_01x03_Male</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x03_Male" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68688bdc-99cf-4c5e-ba0a-90133f3efadc</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x02_Male</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2ccb118-2693-4c0e-8b5e-1207aa5130aa</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>Conn_01x02_Male</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d47fc11-31e5-4d80-a054-8aa34c90ae31</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Conn_01x02_Male</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2cb6d3e-479e-42cb-b10e-9023dc32f8c9</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c48a9240-c532-496c-ac89-f27d260f67de</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>923e9285-eeab-4a77-b6f3-624f35c1da5a</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f504a7fb-9048-4bc5-a7d6-36a741c012b2</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07d84474-8b56-4b64-ab40-ff8be7fd9bd3</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a07b3e9-8fd4-4ce0-af11-85f022258289</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1b15f16-fa44-4ee8-a027-8b2c7d500df2</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd9cebf0-7a7d-422e-8d74-0c219bbb5b8c</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8385c4bb-ba84-446b-894d-de5844d8127e</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3424f7d3-62ca-449c-9e88-d72df8fb8566</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e53833f9-9705-4d9f-96e0-d614aba1c1fd</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61a73fbb-ece3-44d3-91ce-f799075e44b3</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad9d2930-d7ea-4f11-b9de-84de76b2910e</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77617ede-8fab-4558-bf26-a75857e2e355</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de56c570-97bb-4c63-ac96-e8cbc91649b5</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d9f35f7-ecfc-4cc4-bb07-3819918a8be6</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e67cf9e7-1746-4856-8edd-555e3682799f</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6431d773-9d2a-4550-b4f5-2e661c528192</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f1d6889-e23a-4ed7-8ffa-8e8f22795cae</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fcd07e6-04ff-4b0c-9a26-ad572d904615</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7e60816-5768-4815-9c56-184765cb6bd5</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbe349b8-6613-46c9-a301-327049793221</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b85f4051-4924-4ef5-8f46-e5012b0a6e31</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5af474b2-e65e-4cce-95f1-79f337965f93</tstamps>
+    </comp>
+    <comp ref="RV1">
+      <value>R_Potentiometer_Dual</value>
+      <footprint>Potentiometer_THT:Potentiometer_Piher_T-16H_Double_Horizontal</footprint>
+      <libsource lib="Device" part="R_Potentiometer_Dual" description="Dual potentiometer"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f4fd435-3a63-43f1-b0bb-95b0d0c47147</tstamps>
+    </comp>
+    <comp ref="RV2">
+      <value>R_Potentiometer_Dual</value>
+      <footprint>Potentiometer_THT:Potentiometer_Piher_T-16H_Double_Horizontal</footprint>
+      <libsource lib="Device" part="R_Potentiometer_Dual" description="Dual potentiometer"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba3bb3ff-9a2f-4de5-ba97-3a9491ea9505</tstamps>
+    </comp>
+    <comp ref="RV3">
+      <value>R_Potentiometer_Dual</value>
+      <footprint>Potentiometer_THT:Potentiometer_Piher_T-16H_Double_Horizontal</footprint>
+      <libsource lib="Device" part="R_Potentiometer_Dual" description="Dual potentiometer"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72c90db0-b5f6-4fd1-b81d-aaf3ca8dc262</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>TDA2030</value>
+      <footprint>Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical</footprint>
+      <datasheet>http://www.st.com/resource/en/datasheet/cd00000128.pdf</datasheet>
+      <libsource lib="Amplifier_Audio" part="TDA2030" description="14W Hi-Fi Audio Amplifier, TO-220-5"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>687376ad-5699-4b83-a0f3-7beeae7f0dfc</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>TDA2030</value>
+      <footprint>Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical</footprint>
+      <datasheet>http://www.st.com/resource/en/datasheet/cd00000128.pdf</datasheet>
+      <libsource lib="Amplifier_Audio" part="TDA2030" description="14W Hi-Fi Audio Amplifier, TO-220-5"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="sven_bf31.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7bf09607-f409-4781-9f86-4cfcda78e43b</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Amplifier_Audio" part="TDA2030">
+      <description>14W Hi-Fi Audio Amplifier, TO-220-5</description>
+      <docs>http://www.st.com/resource/en/datasheet/cd00000128.pdf</docs>
+      <footprints>
+        <fp>TO*220*StaggerOdd*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TDA2030</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical</field>
+        <field name="Datasheet">http://www.st.com/resource/en/datasheet/cd00000128.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="input"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="-Vs" type="power_in"/>
+        <pin num="4" name="" type="output"/>
+        <pin num="5" name="+Vs" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Male">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Male</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x03_Male">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03_Male</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_Potentiometer_Dual">
+      <description>Dual potentiometer</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Potentiometer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">R_Potentiometer_Dual</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Amplifier_Audio">
+      <uri>/usr/share/kicad/symbols//Amplifier_Audio.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>/usr/share/kicad/symbols//Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>/usr/share/kicad/symbols//Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>/usr/share/kicad/symbols//Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+24V">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="+Vs" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="+Vs" pintype="power_in"/>
+    </net>
+    <net code="2" name="-24V">
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="-Vs" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="-Vs" pintype="power_in"/>
+    </net>
+    <net code="3" name="GND">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="3" pintype="passive"/>
+      <node ref="RV1" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="4" name="Net-(C1-Pad1)">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="RV3" pin="3" pinfunction="3" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(C2-Pad1)">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="RV2" pin="5" pinfunction="5" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(C2-Pad2)">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="RV2" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(C3-Pad1)">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="RV2" pin="3" pinfunction="3" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(C3-Pad2)">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="RV2" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(C4-Pad2)">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="RV2" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(C5-Pad1)">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(C5-Pad2)">
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="RV3" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(C6-Pad2)">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="RV3" pin="4" pinfunction="4" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(C7-Pad1)">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="RV2" pin="6" pinfunction="6" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(C8-Pad1)">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(C8-Pad2)">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="RV3" pin="6" pinfunction="6" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(C9-Pad1)">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(C9-Pad2)">
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(C10-Pad1)">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(C10-Pad2)">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(C11-Pad1)">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(C12-Pad1)">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(C20-Pad1)">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(C20-Pad2)">
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pintype="output"/>
+    </net>
+    <net code="24" name="Net-(C21-Pad1)">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(C21-Pad2)">
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pintype="output"/>
+    </net>
+    <net code="26" name="Net-(D1-Pad1)">
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(D2-Pad1)">
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="28" name="Net-(D5-Pad2)">
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="Net-(J4-Pad1)">
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(R2-Pad2)">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(R3-Pad2)">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="6" pinfunction="6" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(R5-Pad1)">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="RV3" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(R6-Pad2)">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="RV3" pin="5" pinfunction="5" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(R9-Pad1)">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(R10-Pad1)">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="5" pinfunction="5" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(R11-Pad1)">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="+" pintype="input"/>
+    </net>
+    <net code="37" name="Net-(R12-Pad1)">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="+" pintype="input"/>
+    </net>
+    <net code="38" name="Net-(R13-Pad2)">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="-" pintype="input"/>
+    </net>
+    <net code="39" name="Net-(R14-Pad2)">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="-" pintype="input"/>
+    </net>
+  </nets>
+</export>
